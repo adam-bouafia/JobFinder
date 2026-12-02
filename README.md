@@ -1,5 +1,7 @@
 # JobFinder
 
+**Read online:** [adam-bouafia.github.io/JobFinder](https://adam-bouafia.github.io/JobFinder/)
+
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
 ![Typer](https://img.shields.io/badge/CLI-Typer-000000?logo=python&logoColor=white)
